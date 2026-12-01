@@ -68,6 +68,7 @@ Perfect for apps that need secure native authentication while using Neon's Postg
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\* (beta)         | Prerelease |
 | v8.\*.\*       | v8.\*.\*                | ✅          |
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v8 for Capacitor 8). Only the latest major version is actively maintained.

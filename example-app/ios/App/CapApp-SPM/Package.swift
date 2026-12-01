@@ -4,22 +4,21 @@ import PackageDescription
 // DO NOT MODIFY THIS FILE - managed by Capacitor CLI commands
 let package = Package(
     name: "CapApp-SPM",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapApp-SPM",
             targets: ["CapApp-SPM"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", exact: "8.5.3"),
-        .package(name: "CapgoCapacitorNeon", path: "../../../node_modules/.bun/@capgo+capacitor-neon@file+..+6208176db4c62971/node_modules/@capgo/capacitor-neon")
+        .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
+        .package(name: "CapgoCapacitorNeon", path: "../../../node_modules/.bun/@capgo+capacitor-neon@file+..+3a7ef322fa77d354/node_modules/@capgo/capacitor-neon")
     ],
     targets: [
         .target(
             name: "CapApp-SPM",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
+                .product(name: "Capacitor", package: "capacitor-ios"),
                 .product(name: "CapgoCapacitorNeon", package: "CapgoCapacitorNeon")
             ]
         )
