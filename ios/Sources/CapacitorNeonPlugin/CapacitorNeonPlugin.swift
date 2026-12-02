@@ -3,7 +3,7 @@ import Capacitor
 
 @objc(CapacitorNeonPlugin)
 public class CapacitorNeonPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "CapacitorNeonPlugin"
     public let jsName = "CapacitorNeon"
     public let pluginMethods: [CAPPluginMethod] = [

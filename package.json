@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-neon",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Native Neon Auth and Data API integration for Capacitor: Auth, Database, and JWT access",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
